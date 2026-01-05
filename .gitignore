@@ -1,0 +1,14 @@
+
+# Local configuration / secrets
+db.php
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencies / builds (if added later)
+vendor/
+node_modules/
+
